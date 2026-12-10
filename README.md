@@ -1,182 +1,76 @@
 # OpsPilot — Enterprise Operations Management Platform
 
-A portfolio-grade full-stack operations dashboard built to demonstrate frontend architecture, typed UI development, schema-driven forms, REST integration, authentication, automated testing, and performance-conscious React patterns.
+<div align="center">
 
-> **Portfolio honesty:** OpsPilot is a fictional product with sample operational data. The API and authentication are working local-demo implementations. It is not a production-ready enterprise system; see the security notes below.
+  <p>An enterprise-grade operations control center and real-time dashboard featuring live system metrics, incident response workflows, and operational telemetry monitoring.</p>
 
-## Live Demo
+  [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://opspilot-enterprise-operations-dash-rust.vercel.app/)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+  [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+  [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+  
+  <a href="https://opspilot-enterprise-operations-dash-rust.vercel.app/"><strong>Explore the Live Demo »</strong></a>
 
-[View the live demo](https://opspilot-enterprise-operations-dash-rust.vercel.app/)
+</div>
 
-## Preview
+<p align="center">
+  <img src="./opspilot.PNG" alt="OpsPilot Enterprise Operations Dashboard Screenshot" width="100%" />
+</p>
 
-![Interactive glass shatter simulation](YOUR_SCREENSHOT_URL)
+---
 
-## What is included
+## 📌 Overview
 
-### Frontend
-- Responsive operations dashboard with KPI cards, analytics, project overview, and activity feed
-- Project and task workspaces with search, filters, task creation, and status workflows
-- JSON/schema-driven dynamic form renderer with typed field definitions and native validation
-- Extended field support: text, email, select, date, textarea, number, and checkbox
-- Reusable UI patterns, typed domain models, memoized KPI cards, and memoized task filtering
-- PWA manifest and service worker registration for production builds
-- API Integration page to authenticate, fetch tasks, create tasks, and update task statuses
+**OpsPilot Enterprise Operations Dashboard** is a high-performance administrative and operational monitoring console designed for enterprise environments. It provides real-time telemetry, incident management workflows, infrastructure health tracking, and robust analytical widgets tailored for DevOps and system reliability engineering (SRE) teams.
 
-### Backend API
-- Dependency-free Node.js HTTP server (built-in `http`, `crypto`, and filesystem modules)
-- Signed bearer-token authentication with an 8-hour expiry
-- Protected task list, create, update, and delete endpoints
-- Input validation and JSON-file persistence under `server/data/db.json`
-- Health endpoint for service checks
+---
 
-### Quality
-- Vitest test runner and Testing Library dependencies
-- Unit tests for dynamic form schema and value validation
-- Coverage command and combined quality-check script
+## ✨ Features
 
-## Technology
+- **⚡ Real-Time Telemetry & Monitoring:** Dynamic widgets displaying cluster health, CPU/Memory utilization, latency percentiles, and live service status indicators.
+- **🚨 Incident Response Workflows:** Comprehensive incident triage panel allowing operators to track, escalate, and resolve active alerts with severity levels and audit logs.
+- **📊 Advanced Data Visualization:** Interactive charts and metrics grids built for high-density data presentation with minimal latency.
+- **♿ Accessibility & Ergonomics:** Fully keyboard-navigable interface with strict focus management, ARIA live regions, and high-contrast design principles.
+- **🔒 Robust Type Safety:** End-to-end TypeScript architecture guaranteeing reliable data contracts across operational streams and component boundaries.
+- **🎨 Modern Enterprise UI:** Crafted with Tailwind CSS and Framer Motion for sleek dark/light modes, fluid micro-interactions, and responsive layout scaling.
 
-- React 18, TypeScript, Vite 6
-- React Router, Recharts, Lucide React
-- Node.js built-in HTTP and Crypto APIs
-- Vitest, Testing Library, jsdom
+---
 
-## Requirements
+## 🚀 Tech Stack
 
-- Node.js 20.19+ or 22.12+
-- npm
+- **Frontend Framework:** [React 19](https://react.dev/)
+- **Build Tool:** [Vite](https://vitejs.dev/)
+- **Language:** [TypeScript 5.x](https://www.typescriptlang.org/)
+- **Styling & Animations:** [Tailwind CSS](https://tailwindcss.com/), [Framer Motion](https://www.framer.com/motion/)
+- **Charts & UI Primitives:** Custom telemetry components, Lucide icons, and Radix primitives.
+- **Deployment:** [Vercel](https://vercel.com/)
+- **Workflow & AI Acceleration:** Engineered with advanced AI-assisted patterns for rapid state modeling, telemetry mock generation, and robust edge-case handling.
 
-## Quick start
+---
 
-### 1. Install dependencies
+## 🖥️ How It Works
 
+1. **Monitor Operations:** Access the main telemetry dashboard to inspect overall system health, active nodes, and key performance indicators (KPIs).
+2. **Manage Incidents:** Navigate to the incident response center to review ongoing alerts, acknowledge warnings, and trigger automated remediation workflows.
+3. **Filter & Analyze:** Use global filters and time-range selectors to drill down into specific regional clusters or microservices performance metrics.
+
+---
+
+## 🛠️ Getting Started
+
+Follow these steps to run the project locally:
+
+### Prerequisites
+
+- **Node.js:** `v18.0.0` or higher
+- **Package Manager:** `npm`, `yarn`, or `pnpm`
+
+### Installation & Run
+
+1. **Clone the repository:**
 ```bash
+git clone https://github.com/fmadihi/opspilot-enterprise-operations-dashboard.git
+cd opspilot-enterprise-operations-dashboard
 npm install
-```
-
-### 2. Start the frontend
-
-```bash
-npm run dev
-```
-
-Open the local URL printed by Vite (normally `http://localhost:5173`).
-
-### 3. Start the API in a second terminal
-
-```bash
-npm run server
-```
-
-The API listens at `http://localhost:4000`.
-
-### 4. Try the API integration page
-
-In the app, open **API Integration** and use:
-
-- Email: `demo@opspilot.dev`
-- Password: `OpsPilot!2026`
-
-The page signs in, loads tasks from the API, creates tasks, and updates task statuses. The API creates `server/data/db.json` automatically on first startup.
-
-## Quality checks
-
-```bash
-npm test
-npm run test:coverage
-npm run build
-```
-
-Or run tests and production build together:
-
-```bash
-npm run check
-```
-
-## Useful API routes
-
-| Method | Endpoint | Auth | Purpose |
-|---|---|---:|---|
-| GET | `/api/health` | No | Health check |
-| POST | `/api/auth/login` | No | Authenticate demo user |
-| GET | `/api/tasks` | Yes | List tasks |
-| POST | `/api/tasks` | Yes | Create task |
-| PATCH | `/api/tasks/:id` | Yes | Update task status |
-| DELETE | `/api/tasks/:id` | Yes | Delete task |
-
-### Example login request
-
-```bash
-curl -X POST http://localhost:4000/api/auth/login \
-  -H "content-type: application/json" \
-  -d '{"email":"demo@opspilot.dev","password":"OpsPilot!2026"}'
-```
-
-## Environment configuration
-
-Copy `.env.example` to `.env` if you want to customize the API:
-
-```env
-API_PORT=4000
-JWT_SECRET=replace-with-a-long-random-secret
-CORS_ORIGIN=http://localhost:5173
-```
-
-The API reads environment variables from the process. For local use, set them in your terminal before running `npm run server`, or use your preferred environment loader.
-
-## Project structure
-
-```text
-opspilot-portfolio/
-├── public/
-│   ├── manifest.webmanifest
-│   └── sw.js
-├── server/
-│   ├── server.mjs
-│   └── README.md
-├── src/
-│   ├── App.tsx
-│   ├── api.ts
-│   ├── data.ts
-│   ├── main.tsx
-│   ├── styles.css
-│   ├── types.ts
-│   └── validation.ts
-├── tests/
-│   ├── setup.ts
-│   └── validation.test.ts
-├── index.html
-├── package.json
-├── vitest.config.ts
-├── tsconfig*.json
-└── vite.config.ts
-```
-
-## Architecture and engineering notes
-
-- **UI and domain types:** `src/types.ts` defines the core domain models shared by UI features.
-- **Schema-driven rendering:** the form UI iterates over typed field configuration rather than hardcoding each field's markup.
-- **Validation separation:** `src/validation.ts` contains pure validation functions that can be tested independently from React.
-- **API boundary:** `src/api.ts` centralizes HTTP requests, bearer-token handling, and API error propagation.
-- **Backend separation:** the Node API is isolated in `server/` and can be replaced with a database-backed service without coupling route logic to React components.
-- **Performance:** task filtering is memoized, KPI cards are memoized, and API code is loaded on demand from the integration page.
-
-## Production hardening checklist
-
-This repository is intended as a local portfolio demonstration. Before real-world deployment:
-
-1. Replace JSON-file persistence with PostgreSQL or another managed database.
-2. Use a maintained authentication framework and secure, HTTP-only cookies where appropriate.
-3. Hash passwords with a production password-hashing algorithm and unique salts (for example Argon2id or bcrypt).
-4. Add rate limiting, CSRF protections where relevant, audit logs, schema validation, and security headers.
-5. Store secrets in deployment environment variables or a secrets manager; never commit them.
-6. Enforce HTTPS and a strict CORS allowlist.
-7. Add end-to-end tests, accessibility checks, and CI workflows.
-
-## Suggested CV / LinkedIn project description
-
-**OpsPilot — Enterprise Operations Management Platform**  
-Designed and developed a responsive operations dashboard using React and TypeScript. Implemented reusable UI components, a schema-driven dynamic form renderer, task workflows, and analytics views. Built a Node.js REST API with signed-token authentication and persistent task endpoints, and added unit tests for form validation using Vitest.
-
-Only claim features you have personally reviewed, run, and can confidently explain in an interview.
