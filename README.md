@@ -4,6 +4,14 @@ A portfolio-grade full-stack operations dashboard built to demonstrate frontend 
 
 > **Portfolio honesty:** OpsPilot is a fictional product with sample operational data. The API and authentication are working local-demo implementations. It is not a production-ready enterprise system; see the security notes below.
 
+## Live Demo
+
+[View the live demo](https://opspilot-enterprise-operations-dash-rust.vercel.app/)
+
+## Preview
+
+![Interactive glass shatter simulation](YOUR_SCREENSHOT_URL)
+
 ## What is included
 
 ### Frontend
